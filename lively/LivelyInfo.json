@@ -1,0 +1,11 @@
+{
+  "AppVersion": "1.0.0.0",
+  "Title": "Weatherscape",
+  "Thumbnail": "thumbnail.png",
+  "Preview": "thumbnail.png",
+  "Desc": "A living weather world that follows your real time, season and weather. Light on battery: pauses when hidden.",
+  "Author": "Weatherscape",
+  "License": "MIT",
+  "Type": 1,
+  "FileName": "index.html"
+}

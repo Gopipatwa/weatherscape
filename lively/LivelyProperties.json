@@ -1,0 +1,237 @@
+{
+  "scene": {
+    "type": "dropdown",
+    "text": "Scene",
+    "value": 0,
+    "items": [
+      "Village",
+      "Urban city",
+      "Farmland",
+      "Mountain lake",
+      "Beach & harbor",
+      "Desert"
+    ]
+  },
+  "city": {
+    "type": "textbox",
+    "text": "City (blank = auto-detect)",
+    "value": ""
+  },
+  "label1": {
+    "type": "label",
+    "text": "Time & weather"
+  },
+  "timeMode": {
+    "type": "dropdown",
+    "text": "Time of day",
+    "value": 0,
+    "items": [
+      "Live (system clock)",
+      "Manual hour",
+      "Time-lapse"
+    ]
+  },
+  "hour": {
+    "type": "slider",
+    "text": "Manual hour (0-24)",
+    "min": 0,
+    "max": 24,
+    "step": 0.25,
+    "value": 12
+  },
+  "lapseSpeed": {
+    "type": "dropdown",
+    "text": "Time-lapse speed",
+    "value": 0,
+    "items": [
+      "10 min / second",
+      "1 hour / second",
+      "12 hours / second",
+      "1 day / second"
+    ]
+  },
+  "weather": {
+    "type": "dropdown",
+    "text": "Weather",
+    "value": 0,
+    "items": [
+      "Live",
+      "Clear",
+      "Partly cloudy",
+      "Overcast",
+      "Fog",
+      "Rain",
+      "Thunderstorm",
+      "Snow"
+    ]
+  },
+  "season": {
+    "type": "dropdown",
+    "text": "Season",
+    "value": 0,
+    "items": [
+      "Auto (by date)",
+      "Spring",
+      "Summer",
+      "Autumn",
+      "Winter"
+    ]
+  },
+  "label2": {
+    "type": "label",
+    "text": "Look"
+  },
+  "density": {
+    "type": "slider",
+    "text": "Particle density",
+    "min": 0.2,
+    "max": 1.5,
+    "step": 0.05,
+    "value": 1
+  },
+  "grade": {
+    "type": "dropdown",
+    "text": "Colour grade",
+    "value": 0,
+    "items": [
+      "None",
+      "Warm",
+      "Cool",
+      "Dream",
+      "Mono"
+    ]
+  },
+  "labelEl": {
+    "type": "label",
+    "text": "Elements"
+  },
+  "clouds": {
+    "type": "checkbox",
+    "text": "Clouds",
+    "value": true
+  },
+  "stars": {
+    "type": "checkbox",
+    "text": "Stars, aurora & shooting stars",
+    "value": true
+  },
+  "birds": {
+    "type": "checkbox",
+    "text": "Birds & bats",
+    "value": true
+  },
+  "lights": {
+    "type": "checkbox",
+    "text": "Building & street lights",
+    "value": true
+  },
+  "smoke": {
+    "type": "checkbox",
+    "text": "Chimney smoke",
+    "value": true
+  },
+  "wind": {
+    "type": "checkbox",
+    "text": "Wind (fans, sway, flags)",
+    "value": true
+  },
+  "life": {
+    "type": "checkbox",
+    "text": "People, animals & vehicles",
+    "value": true
+  },
+  "seasonal": {
+    "type": "checkbox",
+    "text": "Leaves, petals & fireflies",
+    "value": true
+  },
+  "extras": {
+    "type": "checkbox",
+    "text": "Rainbows",
+    "value": true
+  },
+  "fireworks": {
+    "type": "checkbox",
+    "text": "Fireworks on dark evenings",
+    "value": true
+  },
+  "label3": {
+    "type": "label",
+    "text": "Info panel"
+  },
+  "hud": {
+    "type": "dropdown",
+    "text": "Info panel",
+    "value": 1,
+    "items": [
+      "Off",
+      "Compact (time + temperature)",
+      "Full"
+    ]
+  },
+  "hudPos": {
+    "type": "dropdown",
+    "text": "Info panel position",
+    "value": 0,
+    "items": [
+      "Default (top-left)",
+      "Top-left",
+      "Top-right",
+      "Bottom-left",
+      "Bottom-right",
+      "Centre"
+    ]
+  },
+  "forecast": {
+    "type": "checkbox",
+    "text": "Show forecast strip",
+    "value": false
+  },
+  "fahrenheit": {
+    "type": "checkbox",
+    "text": "Fahrenheit",
+    "value": false
+  },
+  "clock24": {
+    "type": "checkbox",
+    "text": "24-hour clock",
+    "value": false
+  },
+  "label4": {
+    "type": "label",
+    "text": "Performance"
+  },
+  "quality": {
+    "type": "dropdown",
+    "text": "Quality",
+    "value": 0,
+    "items": [
+      "Auto (adapts to battery)",
+      "Eco",
+      "Balanced",
+      "High"
+    ]
+  },
+  "fps": {
+    "type": "dropdown",
+    "text": "Frame-rate cap",
+    "value": 0,
+    "items": [
+      "From quality preset",
+      "10 fps",
+      "15 fps",
+      "20 fps",
+      "30 fps",
+      "45 fps",
+      "60 fps"
+    ]
+  },
+  "speed": {
+    "type": "slider",
+    "text": "Animation speed",
+    "min": 0.25,
+    "max": 2,
+    "step": 0.05,
+    "value": 1
+  }
+}
